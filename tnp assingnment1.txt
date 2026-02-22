@@ -1,0 +1,154 @@
+que1
+
+num = int(input("Enter a number: "))
+
+if num & 1 == 0:
+    print("The number is Even")
+else:
+    print("The number is Odd")
+
+que2
+year = int(input("Enter a year: "))
+
+
+if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
+    print("It is a Leap Year")
+else:
+    print("It is not a Leap Year")
+
+que3
+
+num = int(input("Enter a number: "))
+
+
+if num % 5 == 0 and num % 11 == 0:
+    print("The number is divisible by both 5 and 11")
+else:
+    print("The number is NOT divisible by both 5 and 11")
+
+que4
+
+
+ch = input("Enter a single character: ")
+
+
+ch = ch.lower()
+
+if ch.isalpha() and len(ch) == 1:
+    if ch in ['a', 'e', 'i', 'o', 'u']:
+        print("It is a Vowel")
+    else:
+        print("It is a Consonant")
+else:
+    print("Please enter a single alphabet character")
+
+
+QUE5
+
+
+cp = float(input("Enter Cost Price: "))
+sp = float(input("Enter Selling Price: "))
+
+
+if sp > cp:
+    profit = sp - cp
+    profit_percent = (profit / cp) * 100
+    print("Profit Amount:", profit)
+    print("Profit Percentage: {:.2f}%".format(profit_percent))
+
+elif cp > sp:
+    loss = cp - sp
+    loss_percent = (loss / cp) * 100
+    print("Loss Amount:", loss)
+    print("Loss Percentage: {:.2f}%".format(loss_percent))
+
+else:
+    print("No Profit No Loss")
+
+QUE6
+
+
+total = 0
+
+
+for i in range(1, 6):
+    marks = float(input(f"Enter marks for subject {i}: "))
+    total += marks
+
+
+percentage = total / 5
+
+print("Total Marks:", total)
+print("Percentage:", percentage)
+
+
+if percentage >= 90:
+    grade = "A"
+elif percentage >= 75:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
+elif percentage >= 40:
+    grade = "D"
+else:
+    grade = "F"
+
+print("Grade:", grade)
+
+QUE7
+
+
+ch = input("Enter a character: ")
+
+
+if 'A' <= ch <= 'Z':
+    
+    lower = chr(ord(ch) + 32)
+    print("Lowercase:", lower)
+else:
+    print("Character is not an uppercase letter")
+
+QUE8
+
+
+x = int(input("Enter number x: "))
+y = int(input("Enter number y: "))
+
+
+next_multiple = ((x // y) + 1) * y
+
+print("The smallest number greater than", x, "that is divisible by", y, "is:", next_multiple)
+
+que8
+
+def calculate_electricity_bill(units):
+    bill = 0.0
+    
+    
+    if units <= 50:
+        bill = units * 0.50
+    else:
+        bill = 50 * 0.50
+        remaining_units = units - 50
+        
+        
+        if remaining_units <= 100:
+            bill += remaining_units * 0.75
+        else:
+            bill += 100 * 0.75
+            remaining_units -= 100
+            
+            
+            if remaining_units <= 100:
+                bill += remaining_units * 1.20
+            else:
+              
+                bill += remaining_units * 1.20
+                
+    return bill
+
+
+
+
+
+
